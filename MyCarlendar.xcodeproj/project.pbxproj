@@ -19,7 +19,7 @@
 		EA1F377A28B50DA70031B94E /* MyCarlendarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCarlendarApp.swift; sourceTree = "<group>"; };
 		EA1F377B28B50DA70031B94E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		EA1F377C28B50DA80031B94E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		EA1F378128B50DA80031B94E /* MyCarlendar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyCarlendar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA1F378128B50DA80031B94E /* 万能日历.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "万能日历.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		EA1F378728B50DA80031B94E /* MyCarlendar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyCarlendar.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		EA1F378928B50DA80031B94E /* macOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = macOS.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -64,7 +64,7 @@
 		EA1F378228B50DA80031B94E /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				EA1F378128B50DA80031B94E /* MyCarlendar.app */,
+				EA1F378128B50DA80031B94E /* 万能日历.app */,
 				EA1F378728B50DA80031B94E /* MyCarlendar.app */,
 			);
 			name = Products;
@@ -95,7 +95,7 @@
 			);
 			name = "MyCarlendar (iOS)";
 			productName = "MyCarlendar (iOS)";
-			productReference = EA1F378128B50DA80031B94E /* MyCarlendar.app */;
+			productReference = EA1F378128B50DA80031B94E /* 万能日历.app */;
 			productType = "com.apple.product-type.application";
 		};
 		EA1F378628B50DA80031B94E /* MyCarlendar (macOS) */ = {
@@ -324,7 +324,7 @@
 				);
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.wodedata.MyCarlendar;
-				PRODUCT_NAME = MyCarlendar;
+				PRODUCT_NAME = "万能日历";
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -354,7 +354,7 @@
 				);
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.wodedata.MyCarlendar;
-				PRODUCT_NAME = MyCarlendar;
+				PRODUCT_NAME = "万能日历";
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
